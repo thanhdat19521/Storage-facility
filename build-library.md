@@ -140,7 +140,7 @@ import "your-lib/style.css"
 
 `publishConfig`: Cấu hình cách thư viện được public lên npm
 
-### 8. Update config typescript `tsconfig.json`
+### 8. Update config typescript
 `composite: true`	Cho phép tsc dùng build mode (tsc -b)
 
 `declaration: true`	Tạo file .d.ts (declaration types) cho thư viện
