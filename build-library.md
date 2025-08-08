@@ -5,7 +5,7 @@
 ### 1. Install project
 
 ```bash
-  npm create vite@latest
+npm create vite@latest
 ```
 
 ### 2. Create vscode configuration file
@@ -26,7 +26,7 @@
 ### 3. Install prettier - format code
 
 ```bash
-  npm i prettier -D
+npm i prettier -D
 ```
 
 - Tạo file `.prettierrc.json`
@@ -46,17 +46,17 @@
 - Install
 
 ```bash
-  npm install --save-dev husky
+npm install --save-dev husky
 ```
 - Init hook
 ```bash
-  npx husky init
+npx husky init
 ```
 Setup những script cần chạy vào `.husky/pre-commit`
 
 ### 5. Install @types/node và vite-plugin-dts
 ```bash
-    npm i @types/node vite-plugin-dts -D
+npm i @types/node vite-plugin-dts -D
 ```
 
 ### 6. Update configuration `vite.config.ts`
@@ -141,11 +141,17 @@ import "your-lib/style.css"
 `publishConfig`: Cấu hình cách thư viện được public lên npm
 
 ### 8. Update config typescript
+> Thêm cấu hình `compilerOptions` vào tất cả những file config của typescript ()
+
+`noEmit: false`	Cho phép emit output (.d.ts)
+
 `composite: true`	Cho phép tsc dùng build mode (tsc -b)
 
 `declaration: true`	Tạo file .d.ts (declaration types) cho thư viện
 
 `emitDeclarationOnly: true`	Chỉ xuất .d.ts, không xuất .js
+
+> Thêm cấu hình `compilerOptions` vào file chính của typescript `tsconfig.json`
 
 `declarationDir: "dist/types"`	Xuất file .d.ts vào thư mục này
 
@@ -153,9 +159,16 @@ import "your-lib/style.css"
 
 `outDir: "dist/types"`	Nơi xuất file build (trùng với declarationDir)
 
-`noEmit: false`	Cho phép emit output (.d.ts)
-
 `jsx: "react-jsx"`
+
+> Thêm cấu hình `include` vào file chính của typescript `tsconfig.json`
+
+```
+"include": [
+    "src",
+    "./index.ts"
+],
+```
 
 ### 9. Tạo file `src/index.ts`
 Import các file css của dự án/library
