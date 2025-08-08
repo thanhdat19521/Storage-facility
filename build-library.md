@@ -141,7 +141,7 @@ import "your-lib/style.css"
 `publishConfig`: Cấu hình cách thư viện được public lên npm
 
 ### 8. Update config typescript
-> Thêm cấu hình `compilerOptions` vào tất cả những file config của typescript ()
+> Thêm cấu hình `compilerOptions` vào tất cả những file config của typescript
 
 `noEmit: false`	Cho phép emit output (.d.ts)
 
