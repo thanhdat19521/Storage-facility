@@ -86,7 +86,8 @@ export default defineConfig({
         dts({
             insertTypesEntry: true,
             rollupTypes: true,
-            outDir: "./dist/types"
+            outDir: "./dist/types",
+            tsconfigPath: "tsconfig.app.json"
         })
     ],
 })
@@ -108,8 +109,8 @@ export default defineConfig({
 "exports": {
     ".": {
         "types": "./dist/types/index.d.ts",
-        "import": "./dist/index.es.ts",
-        "require": "./dist/index.umd.ts"
+        "import": "./dist/index.es.js",
+        "require": "./dist/index.umd.js"
     },
     "./dist/index.css": "./dist/index.css",
     "./style.css": "./dist/index.css"
