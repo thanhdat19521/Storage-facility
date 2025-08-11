@@ -104,6 +104,8 @@ export default defineConfig({
 
 `outDir`: Nơi xuất file `.d.ts` sau khi build
 
+`tsconfigPath`: Chỉ đích đường dẫn tới file cấu hình `TypeScript`
+
 ### 7. Update config `package.json`
 ```
 "exports": {
@@ -142,7 +144,7 @@ import "your-lib/style.css"
 `publishConfig`: Cấu hình cách thư viện được public lên npm
 
 ### 8. Update config typescript
-> Thêm cấu hình `compilerOptions` vào tất cả những file config của typescript
+> Thêm cấu hình `compilerOptions` vào app config của typescript
 
 `noEmit: false`	Cho phép emit output (.d.ts)
 
@@ -152,8 +154,6 @@ import "your-lib/style.css"
 
 `emitDeclarationOnly: true`	Chỉ xuất .d.ts, không xuất .js
 
-> Thêm cấu hình `compilerOptions` vào file chính của typescript `tsconfig.json`
-
 `declarationDir: "dist/types"`	Xuất file .d.ts vào thư mục này
 
 `rootDir: "src"`	Chỉ định thư mục gốc chứa source
@@ -162,7 +162,7 @@ import "your-lib/style.css"
 
 `jsx: "react-jsx"`
 
-> Thêm cấu hình `include` vào file chính của typescript `tsconfig.json`
+> Chỉ đích các file cần biên dịch
 
 ```
 "include": [
